@@ -88,3 +88,6 @@ You can easily access the corresponding project repositories by clicking on the 
 | L10N-简体中文 | [Repository Link](https://github.com/LocalizedKorabli/Korabli-LESTA-L10N) | [Repository Link](https://github.com/LocalizedKorabli/Korabli-LESTA-L10N-PublicTest) |
 | L10N-繁體中文 | [Repository Link](https://github.com/LocalizedKorabli/Korabli-L10n-CHT) | [Repository Link](https://github.com/LocalizedKorabli/Korabli-L10n-CHT-PublicTest) |
 | I18N-English | [Repository Link](https://github.com/LocalizedKorabli/Korabli-LESTA-I18N) | **This Repository** |
+| I18N-日本語 | [Repository Link](https://github.com/LocalizedKorabli/Korabli-I18n-JA) | [Repository Link](https://github.com/LocalizedKorabli/Korabli-I18n-JA-PT) |
+| I18N-Deutsch | [Repository Link](https://github.com/LocalizedKorabli/Korabli-I18n-DE) | [Repository Link](https://github.com/LocalizedKorabli/Korabli-I18n-DE-PT) |
+| I18N-Español | [Repository Link](https://github.com/LocalizedKorabli/Korabli-I18n-ES) | [Repository Link](https://github.com/LocalizedKorabli/Korabli-I18n-ES-PT) |
